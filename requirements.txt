@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+joblib
+numpy
+scikit-learn
+pydantic
+psycopg2-binary
+
+# Database
+sqlalchemy
+
+# Testing
+pytest
+httpx
+
